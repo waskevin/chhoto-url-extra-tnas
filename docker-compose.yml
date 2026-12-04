@@ -1,0 +1,8 @@
+services:
+  app:
+    image: sintan1729/chhoto-url@sha256:f0178ec1b57491dd4ad24bba3db5d990c58aa7d1af5a5fca1680fbb394d63f6e
+    ports:
+      - "4567"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
